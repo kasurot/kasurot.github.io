@@ -6,16 +6,16 @@ description: "AI agents reach production with an identity before they get a name
 tags: [AI, Identity Strategy, Risk Management, Governance]
 topic: "Identity & Access"
 preview: true
-preview_note: "1,688 words. Two C-suite rounds, seven seats each. Round one graded CFO 8, CIO 8, CISO 9, CEO 8.5, architect 9, editor 8.5, auditor 8.5, and every round-one finding is closed in this text. Changes from round two: the header contradiction on scope fixed, the OWASP agent definition broadened to exclude branching automation, the consent-grant seam closed by classifying a consent as an entitlement grant, US spelling, the two unsourced absolutes softened, the description hedged, and the 44-word sentence split. Declined: moving the agent definition to first use (costs opening weight for a term scoped to the report), and singularising the estates phrase (the five thousand floor is genuinely across estates). Ready for your approval."
+preview_note: "1,679 words. Two C-suite rounds, seven seats each. Round one graded CFO 8, CIO 8, CISO 9, CEO 8.5, architect 9, editor 8.5, auditor 8.5, and every round-one finding is closed. Then the opening was rebuilt: the service-account inventory led the piece as a credential and carried three percentages nothing depended on, which violates brief-standard rules on the credential never leading, the observation being the evidence rather than the ownership of it, and uncited precision reading as self-credentialing. The finding now opens and the record supports the method where the method is prescribed. No seat in either round caught that, and one seat argued the percentages up. Ready for your approval."
 noindex: true
 permalink: /preview/AIGovernance/
 ---
 
-An AI agent deployed to production receives an identity. What it rarely receives is a named owner. That ordering is the whole problem, and it is one thing about AI that can be fixed without waiting for the vendors.
+An AI agent deployed to production receives an identity. What it rarely receives is a named owner, and that ordering is the whole problem.
 
-At a multi-acquisition insurance brokerage I inventoried 1,697 service accounts in a single estate. About 200 were no longer used by anything, so they came out. Another 100 carried advanced permissions, so each was audited individually. The remaining 1,397 were risk-ranked and deferred behind work that could hurt the business. That is 12 percent removed, 6 percent individually audited and 82 percent deliberately deferred: a prioritization, not a sweep.
+A privileged access programme cannot report what it missed. The platform tells you what it vaulted. The accounts nobody onboarded were never in its scope and never appeared in the quarterly access review, so the one population that matters is the population no report describes. Nobody had asked it to look. An agent arrives through that same door: the identity is issued, the owner is not, and nothing in the estate notices.
 
-The service accounts had been out of scope for the privileged access platform and excluded from the quarterly access review, so the platform could tell you what it had vaulted and not what it had missed. Nobody had ever asked it to look. The AI agent problem is that problem on a faster clock.
+The agent problem is that failure on a faster clock. It is also one thing about AI that can be fixed without waiting for the vendors.
 
 ## The authorities have already named the failure, and it is an identity failure
 
@@ -59,7 +59,7 @@ Scope is not a one-time assertion. Enforce it at runtime as well, with tool allo
 
 **What this does not buy.** A register is not a control. Two agents with named owners can be equally over-permissioned, and an owned agent can still be manipulated into exploiting itself. Ownership stops the orphan population and makes the absence of a decision visible. It does not supply the decision and it does not make a permission set correct. If the only thing that changes is a name beside every agent, the estate has bought accountability without reducing exposure.
 
-For the estate already running, use the method I used on the service accounts rather than an open-ended sweep. Risk-rank every agent before the next risk review. Schedule the tail behind work that can hurt the business. Then make the remainder a decision rather than an omission. An agent that stays unowned becomes a risk accepted in writing by the accountable executive for the business unit it serves, and the accepted list goes to the risk committee with the quarterly pack.
+For the estate already running, use the method rather than an open-ended sweep. On a service account estate of 1,697, roughly a tenth had no caller left and came out, a hundred carried advanced permissions and were audited individually, and the rest were risk-ranked and deferred. Risk-rank every agent the same way before the next risk review, and put the tail behind work that can hurt the business. Then make the remainder a decision rather than an omission. An agent that stays unowned becomes a risk accepted in writing by the accountable executive for the business unit it serves, and the accepted list goes to the risk committee with the quarterly pack.
 
 Three accountabilities sit above the deploying team. The accountable executive has to come from the business unit the agent serves. The numbers have to reach the risk committee through whoever sets its agenda. The identity function needs standing authority to block an agent at issuance until it has both attributes. All three sit above the team that deploys the agent, because that team can see its own agent working and cannot see the estate around it.
 
