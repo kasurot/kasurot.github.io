@@ -6,7 +6,7 @@ description: "AI agents reach production with an identity before they get a name
 tags: [AI, Identity Strategy, Risk Management, Governance]
 topic: "Identity & Access"
 preview: true
-preview_note: "1570 words. Three C-suite rounds and a purge round, seven seats each. The purge asked one question only, whether each paragraph belongs, and returned KEEP, CUT or REPLACE with no additions. Applied across the sequence: the four-questions signpost cut; the Palo Alto vendor ratio cut; the OWASP security-side provenance claim cut; every author-estate number removed, including the five thousand floor and the exact total; a consent grant restated plainer; malformed and floating sentences repaired; the claim that the whole test fits in one meeting replaced, because it measures the asking rather than the doing; the estate method now imperative, with privileged agents first; US spelling. Standing rule recorded in brief-standard: no number about the author. Declined and recorded: the identity-failure heading, the ask heading, and the definition of excessive agency. One gap three seats named independently and none could add: an agent whose named owner leaves is an orphan again. Ready for your approval."
+preview_note: "1620 words. Passed the publication gate. CFO and CIO: publish as is. CISO: required an ownership-maintenance clause, because the piece insists scope is not a one-time assertion while leaving ownership asserted once, which is the leaver hole it opened with. Claims auditor: required the bare population claim removed. Mechanical: required the last label heading to become an assertion. Three cited sources, no author estate counts, no client named, no platform recommended."
 noindex: true
 permalink: /preview/AIGovernance/
 ---
@@ -45,15 +45,17 @@ An agent reads untrusted input, so business-normal content becomes an instructio
 
 **Who owns it?** Who owns the identity, and who owns the risk of the data behind it? This is not OWASP's question. Answer this one and the other three get maintained. Answer it with the team that deployed the agent, or with nobody, and you have a shared assumption doing the work of an owner.
 
-## What I am asking you to decide
+## Ownership has to be assigned where the identity is minted
 
-Ask for the owner of every agent currently running. Producing that list is a project, and the project is the finding: an estate that cannot produce it has no owner for anything on it. The count of unowned agents is not zero.
+Ask for the owner of every agent currently running. Producing that list is a project, and the project is the finding: an estate that cannot produce it has no owner for anything on it.
 
 **Direct that no workload identity is issued to an AI agent without two attributes: a named human owner and a stated function.** Enforce it where the identity is minted, at the identity provider or the entitlement grant, not in change control. A manual review step inside an automated release is a step teams route around, and a SaaS feature can be switched on through a consent grant without a change ticket ever being raised. By the time a change request exists, the identity has already been issued. Keep change control as the secondary net for anything that provisions through a pipeline.
 
 Treat a consent that creates an application in your tenant as an entitlement: it takes the same two attributes before approval. Capability that a vendor switches on inside its own service mints nothing you hold, and sits outside this one.
 
 Scope is not a one-time assertion. Enforce it at runtime as well, with tool allowlists, short-lived credentials and an approval step on anything irreversible or external.
+
+Ownership needs a lifecycle, maintained like any other access assignment through joiner, mover and leaver. When a named owner leaves or changes role, the agent gets a successor owner or its identity is suspended at the leaver event. The alternative is finding it at the next review, which is the failure this brief opened with.
 
 **What this does not buy.** A register is not a control. Two agents with named owners can be equally over-permissioned, and an owned agent can still be manipulated into exploiting itself. Ownership stops the orphan population and makes the absence of a decision visible. It does not supply the decision and it does not make a permission set correct. If the only thing that changes is a name beside every agent, the estate has bought accountability without reducing exposure.
 
