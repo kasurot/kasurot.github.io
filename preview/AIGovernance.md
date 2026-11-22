@@ -23,7 +23,7 @@ The [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llmrisk/llm06202
 
 None of those three is about the model. They are the questions an identity practitioner asks about a service account. The first two map cleanly onto identity work and the third does not, because autonomy is not ownership. An agent can carry a named owner and still act unsupervised. An agent can require approval on every call and still have nobody accountable for it. OWASP's remedy for autonomy is a control rather than a register.
 
-In the estates I have worked in, non-human identities run above five thousand, a floor rather than a total. Non-human identity is the umbrella term, and it covers the service accounts already sitting in your estate as well as the agents arriving now. The [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-whitepaper-nonhuman-identity-agentic-ai-governance-v1-cs/) published a paper in May 2026 whose title states the position this brief takes: *The Non-Human Identity Governance Vacuum*, subtitled *AI Agents and the Fastest-Growing Unmanaged Attack Surface*.
+Non-human identity is the umbrella term, and it covers the service accounts already sitting in your estate as well as the agents arriving now. The [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-whitepaper-nonhuman-identity-agentic-ai-governance-v1-cs/) published a paper in May 2026 whose title states the position this brief takes: *The Non-Human Identity Governance Vacuum*, subtitled *AI Agents and the Fastest-Growing Unmanaged Attack Surface*.
 
 ## An agent is worse than a service account, and the difference is not only scope
 
