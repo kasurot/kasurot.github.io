@@ -5,10 +5,7 @@ date: 2026-11-22
 description: "AI agents reach production with an identity before they get a named owner. The governance questions are the ones you should already be asking about service accounts."
 tags: [AI, Identity Strategy, Risk Management, Governance]
 topic: "Identity & Access"
-preview: true
-preview_note: "1620 words. Passed the publication gate. CFO and CIO: publish as is. CISO: required an ownership-maintenance clause, because the piece insists scope is not a one-time assertion while leaving ownership asserted once, which is the leaver hole it opened with. Claims auditor: required the bare population claim removed. Mechanical: required the last label heading to become an assertion. Three cited sources, no author estate counts, no client named, no platform recommended."
-noindex: true
-permalink: /preview/AIGovernance/
+approved: true
 ---
 
 An AI agent deployed to production receives an identity. What it rarely receives is a named owner, and that ordering is the whole problem.
