@@ -1,39 +1,39 @@
 ---
 layout: post
-title: "Every AI Agent Gets an Identity Before It Gets an Owner"
-date: 2026-06-05
-description: "Almost every AI agent reaches production with an identity and no owner. The governance questions are the ones you should already be asking about service accounts."
+title: "An AI Agent Gets an Identity Before It Gets an Owner"
+date: 2026-11-22
+description: "AI agents reach production with an identity and no named owner. The governance questions are the ones you should already be asking about service accounts."
 tags: [AI, Identity Strategy, Risk Management, Governance]
 topic: "Identity & Access"
 preview: true
-preview_note: "Rewritten to 1,650 words with four verified citations, an ask and a five-number reporting block. Reviewed by the C-suite round. The opening states the PAM scope finding instead of the platform credential, and the terminology is standardised to service accounts with non-human identity introduced once as the umbrella. The three decisions no longer assume the reader is the CEO. Ready for your approval."
+preview_note: "1,685 words, four verified citations, an ask and a five-number reporting block. Rewritten 2026-11-22 against the C-suite round: the three-model spectrum was cut (it was the unanimous bail point, and it conflated the authorization axis with the identity-ownership axis), the enforcement point moved from change control to identity issuance, the agent-permission observation was reworded to stay inside the service-account evidence he can defend, the unsourced population claims were removed, and the closing no longer claims a platform. Ready for your approval."
 noindex: true
 permalink: /preview/AIGovernance/
 ---
 
-Almost every AI agent deployed to production receives an identity. Few receive a named owner. That ordering is the whole problem, and it is the one thing about AI you can fix without waiting for anyone.
+An AI agent deployed to production receives an identity. What it rarely receives is a named owner. That ordering is the whole problem, and it is one thing about AI that can be fixed without waiting for the vendors.
 
-At a multi-acquisition insurance brokerage I inventoried 1,697 service accounts in a single estate. About 200 were no longer used by anything, so they came out. Another 100 carried advanced permissions, so each was audited individually and the remainder were risk-ranked and deferred behind work that could hurt the business. The service accounts had been out of scope for the privileged access platform and excluded from the quarterly access review, so the platform could tell you what it had vaulted and not what it had missed. Nobody had ever asked it to look.
+At a multi-acquisition insurance brokerage I inventoried 1,697 service accounts in a single estate. About 200 were no longer used by anything, so they came out. Another 100 carried advanced permissions, so each was audited individually. The remaining 1,397 were risk-ranked and deferred behind work that could hurt the business. That is 12 percent removed, 6 percent individually audited and 82 percent deliberately deferred: a prioritisation, not a sweep.
 
-That work is why this brief exists. The AI agent problem is that problem on a faster clock.
+The service accounts had been out of scope for the privileged access platform and excluded from the quarterly access review, so the platform could tell you what it had vaulted and not what it had missed. Nobody had ever asked it to look. The AI agent problem is that problem on a faster clock.
 
 ## The authorities have already named the failure, and it is an identity failure
 
-The [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) lists **Excessive Agency** as LLM06. Its definition is precise: an LLM-based system is granted the ability to call functions or interface with other systems to undertake actions in response to a prompt, and the risk is that it is granted more than it needs. OWASP names the root cause as *"excessive functionality; excessive permissions; excessive autonomy."*
+The [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) lists **Excessive Agency** as LLM06. An LLM-based system is granted the ability to call functions or interface with other systems to undertake actions in response to a prompt, and the risk is that it is granted more than it needs. OWASP names the root cause as *"excessive functionality; excessive permissions; excessive autonomy."*
 
-None of those three is about the model. They are the questions an identity practitioner asks about a service account, and OWASP arrived at them from the security side of the AI problem rather than the identity side. That is worth noticing, with one caution. The first two map cleanly onto identity work and the third does not, because autonomy is not ownership. An agent can carry a named owner and still act unsupervised. An agent can require approval on every call and still have nobody accountable for it. They are different properties, and OWASP's remedy for autonomy is a control rather than a register.
+None of those three is about the model. They are the questions an identity practitioner asks about a service account, and OWASP arrived at them from the security side of the AI problem rather than the identity side. The first two map cleanly onto identity work and the third does not, because autonomy is not ownership. An agent can carry a named owner and still act unsupervised. An agent can require approval on every call and still have nobody accountable for it. They are different properties, and OWASP's remedy for autonomy is a control rather than a register.
 
-The scale is not marginal. In the estates I have worked in, the count runs above five thousand, a floor rather than a total. [Palo Alto Networks' 2026 Identity Security Landscape](https://www.paloaltonetworks.com/idira/idira-identity-security-landscape), a vendor survey of more than 2,900 security leaders, puts machine identities ahead of human identities by 109 to 1. The [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-whitepaper-nonhuman-identity-agentic-ai-governance-v1-cs/) published a paper in May 2026 whose title states the position this brief takes: *The Non-Human Identity Governance Vacuum*, subtitled *AI Agents and the Fastest-Growing Unmanaged Attack Surface*. Non-human identity is the umbrella term, and it covers the service accounts already sitting in your estate as well as the agents arriving now.
+The scale is not marginal. In the estates I have worked in, non-human identities run above five thousand, a floor rather than a total. Non-human identity is the umbrella term, and it covers the service accounts already sitting in your estate as well as the agents arriving now. [Palo Alto Networks' 2026 Identity Security Landscape](https://www.paloaltonetworks.com/idira/idira-identity-security-landscape), a vendor survey of more than 2,900 cybersecurity decision-makers, puts machine identities ahead of human identities by 109 to 1. The [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-whitepaper-nonhuman-identity-agentic-ai-governance-v1-cs/) published a paper in May 2026 whose title states the position this brief takes: *The Non-Human Identity Governance Vacuum*, subtitled *AI Agents and the Fastest-Growing Unmanaged Attack Surface*.
 
-## Why an agent is worse than a service account
+## An agent is worse than a service account, and the difference is not scope
 
-A service account sits idle until something calls it. Its behaviour is a function of its caller, and the caller is code somebody wrote and can read.
+A service account sits idle until something calls it. Its behaviour is a function of its caller. For integrations you built, the caller is code you wrote and can read. For packaged and vendor applications it usually is not, which is why their grants are so often wrong.
 
 An agent decides. It selects a tool, composes a call and takes a next step without a human in the loop. The permission set may be identical to the service account beside it. What changed is that the permission set is now exercised by something that chooses when and how.
 
-Autonomy is the variable that moved. Scope did not. In the estates I have worked in, agents commonly carry permissions granted at proof of concept, when the intent was to see whether the thing worked at all, and the grant was rarely revisited when it went to production. That is the same failure I found in the service account estate, with one difference that matters to whoever carries the risk: an over-permissioned service account is exploited by somebody who has to find it first, and an over-permissioned agent can be manipulated into exploiting itself.
+Autonomy is the variable that moved fastest, but it did not move alone. Agent permission sets widen as tools are added, so an agent often reaches more downstream systems than the service account beside it. What makes it worse is that the grant is rarely revisited after proof of concept, when the intent was to see whether the thing worked at all. The service account estate showed me the same pattern: grants outlived the intent behind them. The difference that matters to whoever carries the risk is this. An over-permissioned service account is exploited by somebody who has to find it first. An over-permissioned agent can be manipulated into exploiting itself.
 
-The mechanism deserves stating precisely, because it is where the service account comparison flatters us. An agent reads untrusted input, so business-normal content becomes the caller: an email, a ticket, a page. The exploit channel is not a secret sitting in a repository, which at least has to leak. It is your ordinary operating traffic, which never has to.
+The mechanism deserves a precise statement, because it is where the comparison flatters us. An agent reads untrusted input, so business-normal content becomes an instruction the agent may act on: an email, a ticket, a page, a tool result. The agent stays the principal and keeps its credentials. What an attacker borrows is the agent's own authority, by steering it. That is a confused deputy rather than a caller substitution, and it means the attack channel is your ordinary operating traffic, which never has to leak. There is no general mitigation for it yet, which is worth knowing before granting write access to something that reads mail.
 
 ## Four questions, three of which OWASP already asks
 
@@ -41,50 +41,36 @@ For every AI agent, four questions. The first three are OWASP's causes. The four
 
 **What does it do?** Not what the vendor describes. The specific business function and the specific actions. If you cannot answer this you cannot scope its permissions. This is excessive functionality.
 
-**Is it scoped to that?** Are the permissions bounded to those actions and nothing else? In most estates they were granted during deployment, the task changed, and the grant did not. This is excessive permissions.
+**Is it scoped to that?** Are the permissions bounded to those actions and nothing else? Grants are usually made at deployment, the task changes, and the grant does not. This is excessive permissions.
 
 **How much can it do without a human saying yes?** This is OWASP's excessive autonomy, and it is the question identity practitioners most often skip. It is answered with approval gates, action limits and short-lived credentials rather than with an inventory. If an agent can wire money, delete a tenant or send externally without a confirmation step, autonomy is your exposure regardless of who owns it.
 
-**Who owns it?** Who owns the identity, and who owns the risk of the data behind it? This is not OWASP's question, and it is the one that determines whether the other three are ever answered. If the answer is the team that deployed it, or nobody, you have a shared assumption that somebody is watching.
-
-Answer all four and you have governance. Fail the fourth and the first three become a form you fill in once.
-
-## The spectrum, and why this is an architectural decision
-
-Agent identity is not a binary. It is a spectrum, and the choice determines your control model.
-
-**Fully autonomous.** The agent holds its own identity, permissions and lifecycle. The user is a trigger. This is what most vendors ship, and it creates the heaviest governance burden, because the lifecycle has no connection to any human and autonomy sits at its maximum.
-
-**Delegated.** The agent has its own identity but acts on behalf of a user, with permissions granted by consent, and its actions trace back to a person. This is where the industry is converging. The agent keeps its autonomy and the human keeps the accountability.
-
-**User-owned.** The identity belongs to the user and the agent is scoped beneath it. No separate lifecycle and no orphan population. It is not in production at scale, and when it arrives it will be the cheapest governance model available, because it inherits ownership instead of creating it.
-
-Most organisations are deploying the first because it is what arrived, then governing it with controls designed for the second. Decide which point on the spectrum you are designing around before the estate decides for you.
+**Who owns it?** Who owns the identity, and who owns the risk of the data behind it? This is not OWASP's question. Answer this one and the other three get maintained. Answer it with the team that deployed the agent, or with nobody, and you have a shared assumption that somebody is watching.
 
 ## What I am asking you to decide
 
-A tool will find the orphans and surface the over-permissioned agents. A tool is not a strategy, and discovery without ownership produces a longer list and the same exposure.
+The test takes one meeting. Name the owner of every agent currently running. If the list cannot be produced, the exposure is not hypothetical and the number is not zero.
 
-**Direct that no AI agent enters production without a named human owner and a permission set scoped to a stated function.**
+**Direct that no workload identity is issued to an AI agent without two attributes: a named human owner and a stated function.** Enforce it where the identity is minted, at the identity provider or the entitlement grant, not in change control. A manual review step inside an automated release is a step teams route around, and a SaaS feature switched on through a consent grant never becomes a change ticket at all. By the time a change request exists, the identity has already been issued. Keep change control as the secondary net for anything that provisions through a pipeline.
 
-That sentence is narrow on purpose. It needs no platform, no policy library and no maturity model, and it is enforceable at the point of deployment, which is the only point where it is free. The cost is two fields in an inventory and a gate in change control, which is why it needs no budget line and should not wait for one.
+Scope is not a one-time assertion. Enforce it at runtime as well, with tool allowlists, short-lived credentials and an approval step on anything irreversible or external.
 
-For the estate already running, use the method I used on the service accounts rather than an open-ended sweep: **register or risk-rank every agent before the next risk review, schedule the tail behind work that can hurt the business, and decommission unowned agents by default unless an owner is named.** A deadline that requires every agent registered is a deadline that slips. A deadline that requires every agent ranked does not.
+**What this does not buy.** A register is not a control. Two agents with named owners can be equally over-permissioned, and an owned agent can still be manipulated into exploiting itself. Ownership stops the orphan population and makes the absence of a decision visible. It does not supply the decision and it does not make a permission set correct. If the only thing that changes is a name beside every agent, the estate has bought accountability without reducing exposure.
 
-Three of those decisions sit above the deploying team and cannot be delegated to it. The accountable executive has to come from the business unit the agent serves. The numbers have to reach the risk committee through whoever sets its agenda. The identity function needs standing authority to block any agent at deployment until it has both fields. Whichever of them is yours, none of them belongs to the team that shipped the agent.
+For the estate already running, use the method I used on the service accounts rather than an open-ended sweep. Risk-rank every agent before the next risk review. Schedule the tail behind work that can hurt the business. Then make the remainder a decision rather than an omission: an agent that stays unowned becomes a risk accepted in writing by the accountable executive for the business unit it serves, and the accepted list goes to the risk committee with the quarterly pack. A deadline that requires every agent registered is a deadline that slips. A deadline that requires every agent ranked does not.
 
-Report quarterly, on five numbers.
+Three of those accountabilities sit above the deploying team. The accountable executive has to come from the business unit the agent serves. The numbers have to reach the risk committee through whoever sets its agenda. The identity function needs standing authority to block an agent at issuance until it has both attributes. Whichever of them is yours, all three sit above the team that deploys the agent, because that team can see its own agent working and cannot see the estate around it.
 
-**Agents in production.** The count, against the prior quarter. Define "agent" in the counting rule before you publish the first number, or every percentage below inherits the ambiguity.
+Report quarterly on five numbers, in the pack the risk committee already receives rather than a sixth one. Define "agent" in the counting rule before the first number is published: an agent is a system that selects its actions at runtime. Every percentage below inherits that definition.
 
-**Agents with a named owner.** As a percentage, and it is the number that fills fastest. It measures registration rather than ownership, so treat a high figure as progress and not as assurance.
+**Agents with a named owner.** As a percentage. It measures registration rather than ownership, so treat a high figure as progress and not as assurance.
 
-**Agents with permissions scoped to a stated function.** As a percentage.
+**Agents with permissions scoped to a stated function and enforced at runtime.** As a percentage.
 
 **Agents reviewed and either constrained or retired.** The count. This is the only figure here that is an outcome rather than a coverage number, and it is the one I would read first.
 
-**Agents at the fully autonomous point of the spectrum, owned or not.** The count. This is the population where scope and autonomy are both at maximum, and a named owner does not reduce it. If a dashboard reports zero exposure because every agent has an owner, this is the number that contradicts it.
+**Agents that can take an irreversible or external action without a human approval step.** The count. Autonomy is at its maximum in this population regardless of who owns it, and a named owner does not reduce it. If a dashboard reports zero exposure because every agent has an owner, this is the number that contradicts it.
 
-The self-test takes one question and can be run inside a meeting: name the owner of every agent currently running. If the list cannot be produced, the exposure is not hypothetical and the number is not zero.
+**Agents holding credentials outside the privileged access platform.** The count. It is the finding the estate inventory opened with, and it is the only number that moves whoever owns privileged access.
 
-The governance thinking for non-human identity already exists. [NIST's AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) supplies the risk vocabulary and the privileged access platforms you already own supply the controls, though neither yet addresses agent credentials head-on. What AI changed is the population size and the speed. It did not change the question: who owns this, how much can it do without a yes, and what can it reach.
+The governance thinking for non-human identity already exists. [NIST's AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) supplies the risk-management vocabulary, and the privileged access functions you already run supply the control mechanics. Neither addresses agent authorization end to end yet. What AI changed is the population size and the speed. It did not change the question: who owns this, and how much can it do without a yes.
