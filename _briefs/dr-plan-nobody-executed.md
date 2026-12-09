@@ -6,10 +6,6 @@ description: "Most disaster recovery plans describe a failover and many have nev
 tags: [Risk Management, Operations]
 topic: "Risk & Governance"
 approved: true
-preview: true
-preview_note: "Week 3 of the six-week plan, rebuilt from DisasterOpportunity. Draft for review; pinning on the declaration clock."
-noindex: true
-permalink: /preview/dr-declaration/
 ---
 
 **Most disaster recovery plans describe a failover, and many have never been through one.** The document names the secondary site, the restore order, the call tree, the RTO for each service. What it does not contain is a measured answer to the question that governs the entire event: how long it takes, from the first credible signal, until a person with the authority to commit money and change how the organization operates declares a disaster.
