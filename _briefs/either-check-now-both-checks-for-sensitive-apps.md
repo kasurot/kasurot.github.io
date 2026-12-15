@@ -4,7 +4,7 @@ title: "Either Check Now. Both Checks for Sensitive Apps by Dated Wave or Writte
 date: 2026-12-15
 description: "One estate moved from push approval for everyone to a transition rule: a managed, compliant device or a phishing-resistant passkey. Sensitive applications move to both checks as the end state, and what a stolen session can reach needs tiering of its own. The transition is much better than the starting point. It is not the destination."
 tags: [Zero Trust, Identity Governance, Security Architecture]
-topic: "Security Architecture"
+topic: "Identity & Access"
 approved: true
 ---
 
