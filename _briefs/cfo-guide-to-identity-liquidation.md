@@ -5,11 +5,6 @@ date: 2026-11-11
 description: "A renewal quote is one number. The decision behind it is five, and only one of those appears on the page you were sent. Here is the arithmetic."
 tags: [Capital Efficiency, Identity Strategy, Vendor Management]
 topic: "Capital & Vendors"
-image: /images/identity-liquidation.jpg
-image_width: 1600
-image_height: 640
-image_alt: "A plant room with two parallel pipe runs crossing the frame. The upper run is wrapped in pale gray insulation held by metal banding. Below it a bare steel pipe runs rusted and flaking, fitted with an open cast iron valve dripping onto the concrete floor."
-og_image: /images/identity-liquidation-og.jpg
 approved: true
 ---
 
